@@ -1,0 +1,20 @@
+{
+  "name": "bookish",
+  "module": "src/cli.ts",
+  "type": "module",
+  "private": true,
+  "bin": { "bookish": "src/cli.ts" },
+  "scripts": {
+    "test": "bun test",
+    "bookish": "bun run src/cli.ts"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  },
+  "dependencies": {
+    "pdf-lib": "^1.17.1"
+  }
+}
